@@ -8,17 +8,15 @@ All matrices must refer to the same cell-line identifiers. Gene IDs in dependenc
 |File|Required columns|Notes|
 |---|----|:---:|
 |rna.csv|`sample_id, one column per expression gene`| 0/1; verify missing data treatment|
-|mutation.csv|`[![](/img/zhihu.png "我的知乎，欢迎关注")][zhihu]`|[![](/img/zhihu.png "我的知乎，欢迎关注")][zhihu]|
-|methylation.csv|`[![csdn-logo]][csdn]`|[![csdn-logo]][csdn]|
+|mutation.csv|`sample_id, mutation features`|Binary 0/1; verify missing data treatment|
+|methylation.csv|`sample_id, methylation features`|Numeric values|
+|cnv.csv|`sample_id, copy-number features`|Numeric values|
+|dependency.csv|`sample_id, one column per assayed target gene`|Observed CRISPR dependency scores; missing measured values may be NaN|
+|cnv.csv|`sample_id, copy-number features`|Numeric values|
+|fingerprints.csv|`gene, fixed numeric fingerprint features`|No information from held-out dependency labels|
+|metadata.csv|`sample_id,cancer_type,pten_status`|pten_status encoded WT, LoF, or missing; define independently of labels|
+|pathways.csv|`;gene,pathway`|Fixed pathway mapping matching expression gene names|
 
 
-|| &nbsp;&nbsp;| &nbsp;&nbsp;Numeric expression features|
-mutation.csv&nbsp;&nbsp;sample_id, mutation features&nbsp;&nbsp;Binary 0/1; verify missing data treatment
-methylation.csv&nbsp;&nbsp;sample_id, methylation features&nbsp;&nbsp;Numeric values
-cnv.csv&nbsp;&nbsp;sample_id, copy-number features&nbsp;&nbsp;Numeric values
-dependency.csv&nbsp;&nbsp;sample_id, one column per assayed target gene&nbsp;&nbsp;Observed CRISPR dependency scores; missing measured values may be NaN
-fingerprints.csv&nbsp;&nbsp;gene, fixed numeric fingerprint features&nbsp;&nbsp;No information from held-out dependency labels
-metadata.csv&nbsp;&nbsp;sample_id,cancer_type,pten_status&nbsp;&nbsp;pten_status encoded WT, LoF, or missing; define independently of labels
-pathways.csv&nbsp;&nbsp;gene,pathway&nbsp;&nbsp;Fixed pathway mapping matching expression gene names
 
 Do not infer fingerprint gene order from a matrix shape or file name. Document expression/mutation/methylation/CNV feature ordering, genome identifiers, DepMap release, CRISPR score definition, and which cell lines were dropped from complete-case alignment.
