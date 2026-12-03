@@ -34,13 +34,9 @@ In the file of train/train_tcga_pancancer_multitask.py, we provide the training 
 #Reproducibility caveats
 
 Train-from-scratch prototype: no guaranteed compatibility with an old .pt checkpoint.
-
 Matching test sets, model capacity, tuning budget, and negative controls are required for algorithm claims.
-
 A directionally concordant single-gene effect is not validated double-gene synthetic lethality.
-
 PTEN-genotype association and PLEKHA1–POLL coupling do not establish causal genetic interactions.
-
 Cross-modal reconstruction gains are not automatically dependency prediction gains.
 
 #Citation and license
