@@ -7,7 +7,7 @@ Multi-omics profiling of pre-training and downstream tasks were all downloaded f
 All matrices must refer to the same cell-line identifiers. Gene IDs in dependency measurements must match those in the gene fingerprint table. Inspect exclusion rates when merging modalities.
 |File|Required columns|Notes|
 |---|----|:---:|
-|rna.csv|`sample_id, one column per expression gene`|[![weibo-logo]] 0/1; verify missing data treatment|
+|rna.csv|`sample_id, one column per expression gene`| 0/1; verify missing data treatment|
 |2|`[![](/img/zhihu.png "我的知乎，欢迎关注")][zhihu]`|[![](/img/zhihu.png "我的知乎，欢迎关注")][zhihu]|
 |3|`[![csdn-logo]][csdn]`|[![csdn-logo]][csdn]|
 
