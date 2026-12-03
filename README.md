@@ -5,6 +5,11 @@ PathVulNet explores gene-dependency prediction from multi-omics data. This proto
 
 Multi-omics profiling of pre-training and downstream tasks were all downloaded from the public source. The processed data can be available at https://zenodo.org/records/10944664.
 All matrices must refer to the same cell-line identifiers. Gene IDs in dependency measurements must match those in the gene fingerprint table. Inspect exclusion rates when merging modalities.
+|File|Required columns|Notes|
+|---|----|:---:|
+|1|`[![weibo-logo]](http://weibo.com/linpiaochen)`|[![weibo-logo]](http://weibo.com/linpiaochen)|
+|2|`[![](/img/zhihu.png "我的知乎，欢迎关注")][zhihu]`|[![](/img/zhihu.png "我的知乎，欢迎关注")][zhihu]|
+|3|`[![csdn-logo]][csdn]`|[![csdn-logo]][csdn]|
 
 |File&nbsp;&nbsp;|Required columns &nbsp;&nbsp;|Notes&nbsp;&nbsp;| /b
 |rna.csv| &nbsp;&nbsp;sample_id, one column per expression gene| &nbsp;&nbsp;Numeric expression features|
