@@ -1,8 +1,5 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
-"""
-DeepDEP 训练脚本 - 自动适配维度不匹配的模态
-"""
 
 import os
 import sys
