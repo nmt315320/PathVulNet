@@ -30,6 +30,8 @@ Do not infer fingerprint gene order from a matrix shape or file name. Document e
 Download the processed multi-omics profile from the url of zenodo and put them at the right directory.
 In the file of train/train_tcga_pancancer_multitask.py, we provide the training functions of PathVulNet pre-traing, cancer dependency prediction with the default hyper-parameters. The examples setting of pre-training and fine-tuning PathVulNet are also displayed in the file. You can follow the examples to run PathVulNet.
 
+Prep4DeepDEP is constructed target gene function fingerprints.
+
 
 #Reproducibility caveats
 
