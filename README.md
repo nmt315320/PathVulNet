@@ -8,10 +8,10 @@ All matrices must refer to the same cell-line identifiers. Gene IDs in dependenc
 |File|Required columns|Notes|
 |---|----|:---:|
 |rna.csv|`sample_id, one column per expression gene`| 0/1; verify missing data treatment|
-|2|`[![](/img/zhihu.png "我的知乎，欢迎关注")][zhihu]`|[![](/img/zhihu.png "我的知乎，欢迎关注")][zhihu]|
-|3|`[![csdn-logo]][csdn]`|[![csdn-logo]][csdn]|
+|mutation.csv|`[![](/img/zhihu.png "我的知乎，欢迎关注")][zhihu]`|[![](/img/zhihu.png "我的知乎，欢迎关注")][zhihu]|
+|methylation.csv|`[![csdn-logo]][csdn]`|[![csdn-logo]][csdn]|
 
-|File&nbsp;&nbsp;|Required columns &nbsp;&nbsp;|Notes&nbsp;&nbsp;| /b
+
 || &nbsp;&nbsp;| &nbsp;&nbsp;Numeric expression features|
 mutation.csv&nbsp;&nbsp;sample_id, mutation features&nbsp;&nbsp;Binary 0/1; verify missing data treatment
 methylation.csv&nbsp;&nbsp;sample_id, methylation features&nbsp;&nbsp;Numeric values
